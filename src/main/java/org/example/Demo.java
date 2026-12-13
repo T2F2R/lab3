@@ -9,7 +9,7 @@ public class Demo {
         System.out.println("two parameter result: " + calculator.getSum(6, 7));
         System.out.println("three parameter result: " + calculator.getSum(6, 7, 8));
         System.out.println("multiplication result: " + calculator.getMultiplication(6, 7));
-        
+
         System.out.println("difference result: " + calculator.getDifference(7, 6));
 
         try {
